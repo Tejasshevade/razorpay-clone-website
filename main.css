@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+#main-section {
+    background-color: #02042a;
+}
+
+.see {
+    position: relative;
+}
+
+.see::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    bottom: -10px;
+    left: 0;
+    background-color: #0ea5e9;
+    /* Sky-500 */
+    visibility: hidden;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out;
+}
+
+.see:hover::before {
+    visibility: visible;
+    transform: scaleX(1);
+}
+
+#sectionTwo-left-img {
+    clip-path: inset(50% 25% 20% 0%);
+}
+
+#forth-section {
+    background-image: url(./images/feature-section-2BG.svg);
+    background-size: 100% 100%;
+    padding-bottom: 30rem;
+}
+
+@media (max-width: 768px) {
+    #forth-section {
+        background-image: none;
+        background-color: #02042a;
+        padding-bottom: 5rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    #forth-section {
+        padding-bottom: 15rem;
+    }
+}
+
+/* Companies Scrolling Animation */
+@keyframes companiesList {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+.animate-companies {
+    animation: companiesList 20s linear infinite;
+}
+
+.animate-companies:hover {
+    animation-play-state: paused;
+}
+
+#seven {
+    background-color: #f4f8ff;
+}
+
+.diagonal-cut {
+    clip-path: polygon(0 0, 100% 0, 100% 98%, 0 100%);
+}
